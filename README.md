@@ -62,3 +62,20 @@ Hi! I'm **Murtaza Vhora**, a developer passionate about building modern web appl
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,googlecloud" />
 </p>
 
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Murtaza72Vhora&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Murtaza72Vhora&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Murtaza72Vhora&theme=tokyonight&hide_border=true" />
+
+</div>
+
