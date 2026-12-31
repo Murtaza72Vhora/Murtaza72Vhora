@@ -27,3 +27,38 @@ Hi! I'm **Murtaza Vhora**, a developer passionate about building modern web appl
 - 🌱 Continuously learning, experimenting, and improving.
 - 🤝 Interested in open-source development and collaboration.
 
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### 💻 Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,cs" />
+</p>
+
+### 🎨 Frontend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+</p>
+
+### ⚙️ Backend & Database
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,dotnet,firebase,mongodb,mysql" />
+</p>
+
+### 🤖 AI & Machine Learning
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow" />
+</p>
+
+### 🔧 Tools & Platforms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,googlecloud" />
+</p>
+
